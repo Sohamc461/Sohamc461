@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Soham Chatterjee - GitHub Banner">
+</p>
+
+<br>
 <h1 align="center">Hi, I'm Soham Chatterjee 👋</h1>
 
 <h3 align="center">Electrical Engineering Student | Python Programmer | Technology Enthusiast</h3>
