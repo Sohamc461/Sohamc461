@@ -58,12 +58,16 @@ A Python-based attendance management system using face recognition.
 
 ## 📜 Certifications & Learning
 
+- Spoken Tutorial – C Programming
+- Spoken Tutorial – Python Programming
 - Cisco Networking Academy – Introduction to IoT
 - Cisco Networking Academy – Digital Transformation
 - MATLAB Onramp – MathWorks
 - Microsoft Azure AI Essentials Professional Certificate
 - IBM SkillsBuild – Technical Learning
-
+- Maven Silicon – SWAYAM Plus Course
+- Simplilearn SkillUp – PCB Design
+  
 ## 🎯 Current Goals
 
 - Strengthen programming fundamentals.
@@ -71,8 +75,16 @@ A Python-based attendance management system using face recognition.
 - Explore IoT, AI and computer vision.
 - Expand knowledge across software and hardware technologies.
 
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/soham-chatterjee-03b563397/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
 ---
 
-\<p align="center">
-&#x20; \<i>Learning, Building and Exploring — One Project at a Time.\</i>
-\</p>
+<p align="center">
+  <i>Learning, Building and Exploring — One Project at a Time.</i>
+</p>
