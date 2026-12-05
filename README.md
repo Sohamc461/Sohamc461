@@ -1,8 +1,11 @@
-<h1 align="center">Hi, I'm Soham Chatterjee 👋\</h1>
+<h1 align="center">Hi, I'm Soham Chatterjee 👋</h1>
 
-<h3 align="center">Electrical Engineering Student | Python Programmer | Technology Enthusiast\</h3>
+<h3 align="center">Electrical Engineering Student | Python Programmer | Technology Enthusiast</h3>
 
-<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Engineering+and+Technology;Building+Projects+with+Python;Learning+Something+New+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Exploring+Engineering+and+Technology;Building+Projects+with+Python;Learning+Something+New+Every+Day)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Engineering+and+Technology;Building+Projects+with+Python;Learning+Something+New+Every+Day" />
+</p>
+
 
 ---
 
